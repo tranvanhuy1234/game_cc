@@ -80,6 +80,7 @@ public class PlayerHealth_Map2 : MonoBehaviour
         if (gameOver != null && spawner != null)
         {
             gameOver.ShowGameOver(spawner.zombiesKilled, spawner.totalZombieToSpawn);
+            Camera.main.transform.SetParent(null);
             gameObject.SetActive(false);
         }
     }
